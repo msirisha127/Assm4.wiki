@@ -1,5 +1,5 @@
-Android Project Assignment 
-Creating pages of login, register and any one API
+Android Project Assignment of Creating the Text To Speech API 
+
 
 Login Page/ Main Page
 
